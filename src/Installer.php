@@ -13,7 +13,7 @@ final class Installer
     public static function run(array $argv): int
     {
         $command = $argv[1] ?? 'help';
-        $force = in_array('--force', $argv, true);
+        $force = in_array('--force', $argv, strict: true);
 
         try {
             if ($command === 'help') {
