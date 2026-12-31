@@ -47,7 +47,7 @@ final class InstallerPath
             // @codeCoverageIgnoreEnd
         }
 
-        while ($dir !== '' && !self::isFilesystemRoot($dir) && !file_exists($dir . '/composer.json')) {
+        while (!self::isFilesystemRoot($dir) && !file_exists($dir . '/composer.json')) {
             $dir = dirname($dir);
         }
 
