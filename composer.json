@@ -36,7 +36,6 @@
   "require-dev": {
     "composer/composer": "^2.9.5",
     "ergebnis/composer-normalize": "^2.50.0",
-    "pekral/cursor-rules": "dev-master",
     "pekral/phpcs-rules": "dev-master",
     "pekral/phpstan-rules": "dev-master",
     "pekral/rector-rules": "dev-master",
@@ -62,7 +61,6 @@
     "allow-plugins": {
       "dealerdirect/phpcodesniffer-composer-installer": true,
       "ergebnis/composer-normalize": true,
-      "pekral/cursor-rules": true,
       "pekral/pint-rules": true,
       "pestphp/pest-plugin": true,
       "phpstan/extension-installer": true
