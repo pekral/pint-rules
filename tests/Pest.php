@@ -17,7 +17,7 @@ function pintRulesEnsureDirectory(string $directory): void
         return;
     }
 
-    mkdir($directory, 0777, true);
+    mkdir($directory, 0777, recursive: true);
 }
 
 function pintRulesWriteFile(string $path, string $content): void
